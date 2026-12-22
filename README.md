@@ -15,7 +15,7 @@
 ---
 
 ## 🗂️ Data Source & Preparation (SQLite)
-* **Source:** Publicly available historical trip data provided by Motivate International Inc. via **Divvy System Data** ((https://divvybikes.com/system-data) — AWS S3 repository) under the Divvy Data License Agreement (ROCCC compliant, zero PII).
+* **Source:** Publicly available historical trip data provided by Motivate International Inc. via [**Divvy System Data** ](https://divvybikes.com/system-data) under the Divvy Data License Agreement (ROCCC compliant, zero PII).
 * **Data Cleaning (`01_data_cleaning.sql`):**
   * Consolidated 12 monthly CSV files into a SQLite database (`6,386,317` initial records).
   * Removed **35** duplicate `ride_id` entries.
