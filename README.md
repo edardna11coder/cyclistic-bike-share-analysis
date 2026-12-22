@@ -1,9 +1,5 @@
 # 🚲 Cyclistic Bike-Share Analysis: Converting Casual Riders into Annual Members
 
-[![Tableau Public](https://shields.io)](https://tableau.com)
-![SQLite](https://shields.io)
-![Excel](https://shields.io)
-
 ## 📌 Project Overview & Business Task
 **Cyclistic** is a bike-share program in Chicago featuring over 5,800 bicycles and 600 docking stations. While annual memberships generate significantly higher financial stability than single-ride or full-day passes, **35.22%** of total trips are still taken by casual riders.
 
@@ -12,14 +8,14 @@
 ---
 
 ## 📊 Interactive Dashboard & Code
-* 🔗 **[Explore the Interactive Tableau Public Story](https://tableau.com)**
+* 🔗 **Explore the Interactive Tableau Public Story:** [COLAR_AQUI_O_LINK_1](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 * 🧹 **[SQL Data Cleaning & Transformation (`01_data_cleaning.sql`)](01_data_cleaning.sql)**
 * 🔍 **[SQL Exploratory Analysis Queries (`02_analysis_queries.sql`)](02_analysis_queries.sql)**
 
 ---
 
 ## 🗂️ Data Source & Preparation (SQLite)
-* **Source:** Publicly available historical trip data provided by Motivate International Inc. via [Divvy System Data](https://divvybikes.com) (AWS S3 repository) under the Divvy Data License Agreement (ROCCC compliant, zero PII).
+* **Source:** Publicly available historical trip data provided by Motivate International Inc. via **Divvy System Data** ((https://divvybikes.com/system-data) — AWS S3 repository) under the Divvy Data License Agreement (ROCCC compliant, zero PII).
 * **Data Cleaning (`01_data_cleaning.sql`):**
   * Consolidated 12 monthly CSV files into a SQLite database (`6,386,317` initial records).
   * Removed **35** duplicate `ride_id` entries.
