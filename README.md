@@ -7,7 +7,7 @@
 
 ---
 ## 📊 Interactive Dashboard, Reports & Code
-* 🔗 **[Explore the Interactive Tableau Public Story]([https://tableau.com](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
+* 🔗 **[Explore the Interactive Tableau Public Story](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 * 📄 **[Full Case Study Report (English - PDF)](Cyclistic_Analysis_Report_EN.pdf)**
 * 📄 **[Relatório Completo do Estudo de Caso (Português - PDF)](Cyclistic_Analysis_Report_PT.pdf)**
 * 🧹 **[SQL Data Cleaning & Transformation (01_data_cleaning.sql)](sql/01_data_cleaning.sql)**
