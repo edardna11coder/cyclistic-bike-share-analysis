@@ -6,12 +6,12 @@
 **Business Objective:** Analyze 12 months of historical trip data (**December 2025 – November 2026**) to uncover behavioral differences between **casual riders** and **annual members**, providing data-driven marketing recommendations to Director of Marketing **Lily Moreno** to convert casual riders into annual subscribers.
 
 ---
-
-## 📊 Interactive Dashboard & Code
-* 🔗 [**Explore the Interactive Tableau Public Story**](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-* 🧹 **[SQL Data Cleaning & Transformation (01_data_cleaning.sql)](01_data_cleaning.sql)**
-* 🔍 **[SQL Exploratory Analysis Queries (02_analysis_queries.sql)](02_analysis_queries.sql)**
-
+## 📊 Interactive Dashboard, Reports & Code
+* 🔗 **[Explore the Interactive Tableau Public Story]([https://tableau.com](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))**
+* 📄 **[Full Case Study Report (English - PDF)](Cyclistic_Analysis_Report_EN.pdf)**
+* 📄 **[Relatório Completo do Estudo de Caso (Português - PDF)](Cyclistic_Analysis_Report_PT.pdf)**
+* 🧹 **[SQL Data Cleaning & Transformation (01_data_cleaning.sql)](sql/01_data_cleaning.sql)**
+* 🔍 **[SQL Exploratory Analysis Queries (02_analysis_queries.sql)](sql/02_analysis_queries.sql)**
 ---
 
 ## 🗂️ Data Source & Preparation (SQLite)
