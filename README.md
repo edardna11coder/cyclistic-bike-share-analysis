@@ -1,6 +1,6 @@
 # 🚲 Cyclistic Bike-Share Analysis: Converting Casual Riders into Annual Members
 
-[![Tableau Public](https://shields.io)](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[![Tableau Public](https://shields.io)](https://tableau.com)
 ![SQLite](https://shields.io)
 ![Excel](https://shields.io)
 
@@ -12,7 +12,7 @@
 ---
 
 ## 📊 Interactive Dashboard & Code
-* 🔗 **[Explore the Interactive Tableau Public Story](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+* 🔗 **[Explore the Interactive Tableau Public Story](https://tableau.com)**
 * 🧹 **[SQL Data Cleaning & Transformation (`01_data_cleaning.sql`)](01_data_cleaning.sql)**
 * 🔍 **[SQL Exploratory Analysis Queries (`02_analysis_queries.sql`)](02_analysis_queries.sql)**
 
@@ -62,11 +62,9 @@
 ---
 
 ## 📁 Repository Structure
-```text
-├── README.md
-├── 01_data_cleaning.sql
-├── 02_analysis_queries.sql
-├── dashboard_1_overview.png
-├── dashboard_2_seasonality.png
-└── dashboard_3_recommendations.png
-```
+* `README.md` — Project documentation, key findings, and dashboard previews
+* `01_data_cleaning.sql` — SQLite script for data cleaning, deduplication, and feature engineering
+* `02_analysis_queries.sql` — Aggregated SQL queries answering the core business questions
+* `dashboard_1_overview.png` — Overview & Temporal Patterns dashboard preview
+* `dashboard_2_seasonality.png` — Seasonality, Fleet & Locations dashboard preview
+* `dashboard_3_recommendations.png` — Strategic Recommendations dashboard preview
