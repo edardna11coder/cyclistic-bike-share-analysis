@@ -8,9 +8,9 @@
 ---
 
 ## 📊 Interactive Dashboard & Code
-* [🔗 **Explore the Interactive Tableau Public Story**](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-* 🧹 **[SQL Data Cleaning & Transformation (`01_data_cleaning.sql`)](01_data_cleaning.sql)**
-* 🔍 **[SQL Exploratory Analysis Queries (`02_analysis_queries.sql`)](02_analysis_queries.sql)**
+* 🔗 [**Explore the Interactive Tableau Public Story**](https://public.tableau.com/views/CyclisticBike-ShareAnalysisCasualRidersvs_AnnualMembers/Story1?:language=pt-BR&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+* 🧹 **[SQL Data Cleaning & Transformation (01_data_cleaning.sql)](01_data_cleaning.sql)**
+* 🔍 **[SQL Exploratory Analysis Queries (02_analysis_queries.sql)](02_analysis_queries.sql)**
 
 ---
 
