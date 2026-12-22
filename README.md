@@ -12,6 +12,7 @@
 * 📄 **[Relatório Completo do Estudo de Caso (Português - PDF)](Cyclistic_Analysis_Report_PT.pdf)**
 * 🧹 **[SQL Data Cleaning & Transformation (01_data_cleaning.sql)](sql/01_data_cleaning.sql)**
 * 🔍 **[SQL Exploratory Analysis Queries (02_analysis_queries.sql)](sql/02_analysis_queries.sql)**
+  * 📓 **[Kaggle Case Study Notebook](https://www.kaggle.com/code/zepandrade/cyclisticanalysis-casual-vs-annual)**
 ---
 
 ## 🗂️ Data Source & Preparation (SQLite)
